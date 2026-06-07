@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ================================ */
+* {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ================================ */
+body {
+    background-image: url('https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExb2x2dmtzOHd5ZHhuNnVqcnBwbnFobWR4ZTA5ZzQ4bWpoc291Y2lkZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/EBwpF4EromgYGV3EDF/giphy.gif');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+
+
+
+/* ================================ */
+.container {
+    margin-top: 110px;
+    margin-left: 490px;
+    padding-bottom: 50  px;
+    background: blur;
+    border: 2px white solid;
+    border-radius: 20px;
+    width: 500px;
+    backdrop-filter: blur(10px);
+}
+
+
+
+h1 {
+    margin-top: 20px;
+    text-transform: capitalize;
+    text-align: center;
+    font-size: xxx-large;
+    color: white;
+
+}
+
+form {
+    margin-top: 55px;
+    text-align: center;
+    color: rgb(106, 14, 14);
+}
+
+.username-input {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    width: 400px;
+    height: 30px;
+    border-radius: 10px;
+    outline: none;
+    background: transparent;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    border-left: none;
+    border-right: none;
+    border-top: none;
+    border-bottom: 2px solid rgb(255, 255, 255);
+}
+
+.password-input {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    width: 400px;
+    height: 30px;
+    border-radius: 10px;
+    outline: none;
+    background: transparent;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    border-left: none;
+    border-right: none;
+    border-top: none;
+    border-bottom: 2px solid rgb(255, 255, 255);
+    place
+}
+
+input::placeholder {
+    color: white;
+}
+
+p {
+    padding-left: 120px;
+    color: white;
+}
+
+#btn {
+    background: transparent;
+    width: 250px;
+    border: 2px white solid;
+    height: 40px;
+    border-radius: 14px;
+}
